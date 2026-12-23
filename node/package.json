@@ -1,0 +1,1 @@
+{"description":"Conservative long/flat US equities momentum paper bot for predicted-stocks-week-01","engines":{"node":">=18"},"name":"northstar-equities-momentum","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
